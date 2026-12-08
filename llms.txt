@@ -24,6 +24,9 @@
 - [bad credit motorcycle financing in sandusky](https://local-business-guides.github.io/approval-powersports-sandusky/bad-credit-motorcycle-financing-in-sandusky/): Explore bad credit motorcycle financing in sandusky with pre-approval guidance and lender options. Call Approval Powersports to discuss your next ride.
 - [best bad credit motorcycle financing](https://local-business-guides.github.io/approval-powersports-sandusky/best-bad-credit-motorcycle-financing/): Compare best bad credit motorcycle financing options with pre-approval guidance in Sandusky. Call Approval Powersports to talk through your next step.
 
+## Newsroom
+- [Sandusky Riders Can Review New Motorcycle Financing Guide in Four Formats](https://local-business-guides.github.io/approval-powersports-sandusky/news/2026-12-08-sandusky-riders-can-review-new-motorcycle/): Approval Powersports has released a motorcycle financing guide for Sandusky riders, with versions on its website, YouTube, a podcast and SoundCloud. (2026-12-08)
+
 ## Pages
 - [Bad Credit Motorcycle Financing in Sandusky, Michigan](https://local-business-guides.github.io/approval-powersports-sandusky/): Explore financing options and a broad selection of motorcycles and ATVs with help from a local Sandusky dealer. Call +1810-648-9500.
 - [About Approval Powersports](https://local-business-guides.github.io/approval-powersports-sandusky/about/): About Approval Powersports, Sandusky.
@@ -31,4 +34,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/approval-powersports-sandusky/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/approval-powersports-sandusky/news/rss.xml)
 - [Main resource site](https://approval-powersports-sandusky.localbusinesses1.chatgpt.site)
